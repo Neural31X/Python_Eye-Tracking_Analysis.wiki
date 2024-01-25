@@ -4,8 +4,7 @@ Welcome to the Python_Eye-Tracking_Analysis wiki! ..... 🐇 Follow the white ra
 * Data visualisation (gaze trace plots, heat maps, interest areas-based plots)
 * Values extraction for statistical analysis (based on the defined areas of interest)
 
-Important note: there is no standard way of data (pre)processing. Shared script is written to be run with data collected by an EyeLink 1000 system
-and is adapted to my own research hypothesis (so 2 things to keep in mind). 
+Important note: there is no standard way of data (pre)processing. Shared script (that will be added very soon) is written to be run with data collected by an EyeLink 1000 system and is adapted to my own research hypothesis (so 2 things to keep in mind). 
 
 Below you will find some resources that may be useful to you if you plan to work with Eye-Tracking (I will be updating this list based on my own research and the resources sent to me by people more advanced in their career).
 
