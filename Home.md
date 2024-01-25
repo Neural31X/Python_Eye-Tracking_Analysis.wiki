@@ -9,7 +9,7 @@ and is adapted to my own research hypothesis (so 2 things to keep in mind).
 
 Below you will find some resources that may be useful to you if you plan to work with Eye-Tracking (I will be updating this list based on my own research and the resources sent to me by people more advanced in their career).
 
-**Useful resource to understand the THEORY:**
+**Useful resources to understand the THEORY:**
 * Holmqvist, K., Nyström, M., Andersson, R., Dewhurst, R., Jarodzka, H., & Van de Weijer, J. (2011). Eye tracking: A comprehensive guide to methods and measures. OUP Oxford.
 * Carter, B. T., & Luke, S. G. (2020). Best practices in eye tracking research. International Journal of Psychophysiology, 155, 49-62.
 
