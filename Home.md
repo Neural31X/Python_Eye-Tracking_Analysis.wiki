@@ -11,6 +11,7 @@ Below you will find some resources that may be useful to you if you plan to work
 **Useful resources to understand the THEORY:**
 * Holmqvist, K., Nyström, M., Andersson, R., Dewhurst, R., Jarodzka, H., & Van de Weijer, J. (2011). Eye tracking: A comprehensive guide to methods and measures. OUP Oxford.
 * Carter, B. T., & Luke, S. G. (2020). Best practices in eye tracking research. International Journal of Psychophysiology, 155, 49-62.
+* Fink, L., Simola, J., Tavano, A., Lange, E., Wallot, S., & Laeng, B. (2023). From pre-processing to advanced dynamic modeling of pupil data. Behavior Research Methods, 1-37.
 
 **Useful resources for PROGRAMMING:**
 * Schulz, C., Burch, M., Beck, F., & Weiskopf, D. (2017). Visual data cleansing of low-level eye-tracking data. In Eye Tracking and Visualization: Foundations, Techniques, and Applications. ETVIS 2015 1 (pp. 199-216). Springer International Publishing. In open access here: https://link.springer.com/chapter/10.1007/978-3-319-47024-5_12
